@@ -1,2 +1,8 @@
 # Binary
 watchmen
+
+# Local agent and editor state
+.claude/
+.expert/
+.worktrees/
+.DS_Store
